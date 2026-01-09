@@ -1,5 +1,11 @@
 
-# GraphLens Demo Workspace
+# ⚠️ Repository Moved
+
+> **Note:** The repo is archived because the demo workspace has been moved to [GraphLens main repo](https://github.com/GraphLens/graphlens)
+
+---
+
+# GraphLens Demo Workspace (archived)
 
 This demonstration repository contains an **Angular v20** workspace featuring two simple applications with different architectural approaches: NgModules and Standalone API.
 
